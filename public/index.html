@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shijie Xu | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <span class="brand-mark">SX</span>
+        <span class="brand-name">Shijie Xu</span>
+      </div>
+
+  <nav class="nav" aria-label="Primary">
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#hobbies">Hobbies</a>
+    <a href="/contact">Contact</a>
+  </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- About -->
+    <section id="about" class="section">
+      <div class="container section-grid">
+        <div class="section-text">
+          <h1>Hi, I’m Shijie Xu</h1>
+          <h2 class="subtitle">Student Developer • Web • Backend • Data</h2>
+          <p>
+            I’m a computer science student who enjoys building web apps and experimenting
+            with data-driven projects. I like working across the stack—clean UI, solid APIs,
+            and practical features that help people get things done.
+          </p>
+          <p class="quick-facts">
+            <span> San Francisco Bay Area</span>
+            <span> HTML / CSS / Java / React</span>
+            <span> Goal: build simple, useful products</span>
+          </p>
+        </div>
+
+        <div class="section-media">
+          <img
+            class="profile-img"
+            src="images/profile.jpg"
+            alt="Portrait photo of Shijie Xu"
+          />
+        </div>
+      </div>
+    </section>
+
+
+    <!-- Skills Quiz -->
+    <section id="skills-quiz" class="section">
+      <div class="container">
+        <h2>Skills Quiz</h2>
+        <p class="section-lead">Enter your info and click Start Quiz to see results.</p>
+
+        <div class="quiz-box" aria-label="Skills quiz form">
+          <div class="quiz-row">
+            <label for="username">Name</label>
+            <input id="username" type="text" placeholder="Enter your name" />
+          </div>
+
+          <div class="quiz-row">
+            <label for="age">Age</label>
+            <input id="age" type="number" placeholder="Enter your age" />
+          </div>
+
+          <button class="btn" id="start-quiz" type="button">Start Quiz</button>
+
+          <div class="quiz-output" aria-live="polite">
+            <p id="greeting"></p>
+            <p id="age-check"></p>
+            <p id="skills-list"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section alt">
+      <div class="container">
+        <h2>Projects</h2>
+        <p class="section-lead">
+          A few things I’ve built or worked on recently.
+        </p>
+
+        <div class="card-grid">
+          <article class="card">
+            <h3>Treat Trail (Community Map)</h3>
+            <p>
+              A community-focused app that helps users find verified treat providers on an
+              interactive map. Includes login/register and provider detail pages.
+            </p>
+            <a class="card-link" href="#" target="_blank" rel="noreferrer">View project</a>
+          </article>
+
+          <article class="card">
+            <h3>Hotel Review Search</h3>
+            <p>
+              Java project that loads hotel + review JSON data and supports fast search
+              queries (hotel, reviews, word search) using efficient data structures.
+            </p>
+            <a class="card-link" href="#" target="_blank" rel="noreferrer">View project</a>
+          </article>
+
+          <article class="card">
+            <h3>Text Moderation Dashboard</h3>
+            <p>
+              Backend service that annotates text (e.g., violence, hate) and produces a
+              sensitivity score. Includes user history and sharing features.
+            </p>
+            <a class="card-link" href="#" target="_blank" rel="noreferrer">View project</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Hobbies -->
+    <section id="hobbies" class="section">
+      <div class="container">
+        <h2>Hobbies</h2>
+        <p class="section-lead">
+          Things I do when I’m not coding.
+        </p>
+
+        <div class="card-grid">
+          <article class="card hobby-card">
+            <img class="hobby-img" src="images/gaming.jpg" alt="Gaming setup" />
+            <div class="hobby-content">
+              <h3>Gaming</h3>
+              <p>
+                I enjoy competitive and strategy games. I like learning mechanics, teamwork,
+                and improving over time.
+              </p>
+              <a class="card-link" href="#" target="_blank" rel="noreferrer">Favorite games</a>
+            </div>
+          </article>
+
+          <article class="card hobby-card">
+            <img class="hobby-img" src="images/travel.jpg" alt="Landscape photo from travel" />
+            <div class="hobby-content">
+              <h3>Travel & Exploration</h3>
+              <p>
+                I like visiting new places and taking photos—nature, city walks, and local food.
+              </p>
+              <a class="card-link" href="#" target="_blank" rel="noreferrer">Photo highlights</a>
+            </div>
+          </article>
+
+          <article class="card hobby-card">
+            <img class="hobby-img" src="images/fitness.jpg" alt="Running shoes on a path" />
+            <div class="hobby-content">
+              <h3>Fitness</h3>
+              <p>
+                Staying active helps me focus. I like simple routines like running or gym sessions.
+              </p>
+              <a class="card-link" href="#" target="_blank" rel="noreferrer">Workout notes</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Shijie Xu. All rights reserved.</p>
+      <a class="back-to-top" href="#main">Back to top</a>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+
+  <script src="script.js"></script>
+</body>
+</html>

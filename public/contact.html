@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chatbot | Shijie Xu</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <span class="brand-mark">SX</span>
+        <span class="brand-name">Shijie Xu</span>
+      </div>
+
+      <nav class="nav" aria-label="Primary">
+        <a href="/">Home</a>
+        <a href="/#about">About</a>
+        <a href="/#projects">Projects</a>
+        <a href="/#hobbies">Hobbies</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="section alt">
+      <div class="container">
+        <h2>Upload Document</h2>
+        <div class="form-row">
+          <input type="file" id="document-upload" accept=".pdf,.txt" />
+          <button id="upload-btn" type="button" class="btn">Upload</button>
+        </div>
+
+        <div class="form-row">
+          <h3>Uploaded Documents</h3>
+          <ul id="documents-list"></ul>
+        </div>
+
+        <h2>Chatbot</h2>
+        <p class="section-lead">Enter a prompt below and get a grounded response.</p>
+
+        <form class="contact-form" id="contact-form">
+          <div class="form-row">
+            <label for="retrieval-method">Retrieval Method</label>
+            <select id="retrieval-method" name="retrievalMethod">
+              <option value="semantic">Semantic</option>
+              <option value="tfidf">TF-IDF</option>
+            </select>
+          </div>
+
+          <div class="form-row">
+            <label for="message">Message</label>
+            <textarea
+              id="message"
+              name="message"
+              placeholder="Type your prompt here..."
+              rows="5"
+              required
+            ></textarea>
+          </div>
+
+          <div class="form-row">
+            <button class="btn" id="send-btn" type="submit">Submit</button>
+          </div>
+
+          <div class="form-row">
+            <div id="response" style="margin-top: 12px;"></div>
+          </div>
+
+          <div class="form-row">
+            <h3>Retrieved Evidence</h3>
+            <div id="retrieved-evidence"></div>
+          </div>
+
+          <div class="form-row">
+            <h3>Confidence Metrics</h3>
+            <div id="confidence-metrics"></div>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Shijie Xu. All rights reserved.</p>
+      <a class="back-to-top" href="#main">Back to top</a>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+
+  <script src="script.js"></script>
+</body>
+</html>
